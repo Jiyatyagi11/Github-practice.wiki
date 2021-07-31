@@ -1,3 +1,19 @@
+
+# Table of content
+
+[Markdown syntax class room practice](#Markdown-syntax-class-practice)
+
+[Creating a table](#Creating-a-table)
+
+[Inserting a image](#Inserting-a-image)
+
+[Creating link](#Creating-link)
+
+[Adding a table of contents](#Adding-a-table-of-contents)
+
+
+
+
 # Markdown syntax class room practice
 
 In this section we will do the the following
